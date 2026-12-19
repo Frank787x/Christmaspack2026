@@ -1,0 +1,5 @@
+&c&lThis modpack is outdated!&r
+
+&cTo join the server, please update your modpack to the latest version.
+
+&cYou can update the pack through the Versions tab on its CurseForge modpack page.
